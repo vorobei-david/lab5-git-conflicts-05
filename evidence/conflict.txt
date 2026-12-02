@@ -1,0 +1,12 @@
+Auto-merging references.md
+CONFLICT (content): Merge conflict in references.md
+Automatic merge failed; fix conflicts and then commit the result.
+
+# Литература
+
+<<<<<<< HEAD
+1. Martin, R. C. (2008). *Clean code*. Prentice Hall.
+=======
+1. Robert C. Martin. Clean Code: A Handbook of Agile Software Craftsmanship. 2008.
+2. Fowler, Refactoring, 2018.
+>>>>>>> add-sources
